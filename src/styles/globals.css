@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Manrope", system-ui, sans-serif;
+  --font-sans: "Manrope", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #0b1020;
+  --color-navy: #101827;
+  --color-navy-elevated: #162033;
+  --color-paper: #f5f6f8;
+  --color-paper-pure: #ffffff;
+  --color-cobalt: #3985f6;
+  --color-cobalt-soft: #8ab8ff;
+  --color-slate-muted: #929eaf;
+  --color-slate-dark: #475569;
+}
+
+:root {
+  --bg-dark: #0b1020;
+  --bg-navy: #101827;
+  --bg-surface-dark: #141d31;
+  --bg-light: #f5f6f8;
+  --bg-white: #ffffff;
+
+  --text-light-primary: #f5f6f8;
+  --text-light-secondary: #929eaf;
+  --text-dark-primary: #0b1020;
+  --text-dark-secondary: #475569;
+
+  --accent-primary: #3985f6;
+  --accent-soft: #8ab8ff;
+  --border-dark: rgba(146, 158, 175, 0.16);
+  --border-light: rgba(16, 24, 39, 0.1);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-pill: 9999px;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--bg-dark);
+  color: var(--text-light-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--bg-dark);
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-label {
+  font-family: var(--font-mono);
+}
+
+::selection {
+  background-color: rgba(57, 133, 246, 0.28);
+  color: #ffffff;
+}
+
+/* Visible keyboard focus ring across light and dark surfaces */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Subtle architectural grid texture for dark editorial surfaces */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(138, 184, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(138, 184, 255, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-paper-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 24, 39, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 24, 39, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
