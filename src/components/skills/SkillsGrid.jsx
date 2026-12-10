@@ -72,9 +72,9 @@ export default function SkillsGrid() {
             <p className="font-mono-label text-xs text-[#3985F6]">
               Continuous Growth
             </p>
-            <h3 className="mt-2 font-display text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-[#0B1020]">
+            <h2 className="mt-2 font-display text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-[#0B1020]">
               Applying these foundations in practical builds.
-            </h3>
+            </h2>
             <p className="mt-2 text-sm sm:text-[15px] leading-[1.65] text-[#475569]">
               Every skill listed here represents tools, languages, or concepts I actively study and
               apply across coursework, hackathons, and personal experiments.

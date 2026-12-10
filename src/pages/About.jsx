@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import PageSEO from '../components/PageSEO';
 import AboutHero from '../components/about/AboutHero';
 import AboutIntroduction from '../components/about/AboutIntroduction';
 import EducationSection from '../components/about/EducationSection';
@@ -7,12 +7,9 @@ import ApproachSection from '../components/about/ApproachSection';
 import FutureGoalsSection from '../components/about/FutureGoalsSection';
 
 export default function About() {
-  useEffect(() => {
-    document.title = 'About Me — Lova Mahesh Siriki';
-  }, []);
-
   return (
     <div>
+      <PageSEO path="/about" />
       <AboutHero />
       <AboutIntroduction />
       <EducationSection />

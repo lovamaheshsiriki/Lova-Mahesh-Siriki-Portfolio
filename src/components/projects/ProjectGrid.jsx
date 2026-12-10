@@ -97,6 +97,7 @@ export default function ProjectGrid() {
                     <ProjectCard
                       key={project.id}
                       project={project}
+                      headingTag={featuredMatches.length > 0 ? 'h3' : 'h2'}
                       className={spanClass}
                       delay={Math.min(idx * 0.04, 0.2)}
                     />

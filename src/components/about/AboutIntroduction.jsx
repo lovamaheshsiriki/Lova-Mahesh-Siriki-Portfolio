@@ -16,9 +16,9 @@ export default function AboutIntroduction() {
                 <span className="font-mono-label text-xs font-medium tracking-wider px-2.5 py-1 rounded-full border border-[#0B1020]/12 bg-[#0B1020]/[0.04] text-[#3985F6]">
                   01
                 </span>
-                <span className="text-sm font-medium tracking-wide text-[#475569]">
+                <h2 className="text-sm font-medium tracking-wide text-[#475569]">
                   Personal Story
-                </span>
+                </h2>
               </div>
 
               <blockquote className="border-l-2 border-[#3985F6] pl-5 sm:pl-6">

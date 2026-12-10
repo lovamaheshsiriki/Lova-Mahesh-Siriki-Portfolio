@@ -17,6 +17,7 @@ import ProjectCard from '../components/ProjectCard';
 import SectionHeading from '../components/SectionHeading';
 import SocialLinks from '../components/SocialLinks';
 import AnimatedSection from '../components/AnimatedSection';
+import PageSEO from '../components/PageSEO';
 import { profileData } from '../data/profile';
 import { projectsData } from '../data/projects';
 import { experienceData } from '../data/experience';
@@ -28,10 +29,6 @@ export default function Home() {
   const [activeFocusIndex, setActiveFocusIndex] = useState(0);
   const [emailCopied, setEmailCopied] = useState(false);
   const shouldReduceMotion = useReducedMotion();
-
-  useEffect(() => {
-    document.title = 'Lova Mahesh Siriki — CS Undergraduate, Software & AI/ML';
-  }, []);
 
   useEffect(() => {
     if (shouldReduceMotion) return undefined;
@@ -56,6 +53,7 @@ export default function Home() {
 
   return (
     <div className="overflow-x-clip">
+      <PageSEO path="/" />
       {/* =====================================================================
           HERO SECTION — Deep Obsidian Surface
       ===================================================================== */}

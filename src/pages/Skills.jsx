@@ -1,14 +1,11 @@
-import { useEffect } from 'react';
+import PageSEO from '../components/PageSEO';
 import SkillsHero from '../components/skills/SkillsHero';
 import SkillsGrid from '../components/skills/SkillsGrid';
 
 export default function Skills() {
-  useEffect(() => {
-    document.title = 'Technical Skills — Lova Mahesh Siriki';
-  }, []);
-
   return (
     <div>
+      <PageSEO path="/skills" />
       <SkillsHero />
       <SkillsGrid />
     </div>

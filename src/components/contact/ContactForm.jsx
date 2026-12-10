@@ -79,9 +79,9 @@ export default function ContactForm() {
           <span className="font-mono-label text-xs text-[#3985F6]">
             Compose Message
           </span>
-          <h3 className="mt-2 font-display text-2xl font-semibold tracking-[-0.025em] text-[#0B1020]">
+          <h2 className="mt-2 font-display text-2xl font-semibold tracking-[-0.025em] text-[#0B1020]">
             Send via WhatsApp or Email
-          </h3>
+          </h2>
           <p className="mt-1.5 text-sm text-[#475569]">
             Fill in your details below, then choose your preferred app to review
             and manually send your message.

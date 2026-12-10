@@ -8,9 +8,11 @@ const EDITORIAL_EASE = [0.22, 1, 0.36, 1];
 
 export default function ProjectCard({
   project,
+  headingTag = 'h3',
   className = '',
   delay = 0,
 }) {
+  const HeadingTag = headingTag;
   const [detailsOpen, setDetailsOpen] = useState(
     project.id === 'netsage-ai'
   );
@@ -40,9 +42,9 @@ export default function ProjectCard({
             </span>
           </div>
 
-          <h3 className="mt-3 font-display text-xl sm:text-[1.4rem] font-semibold tracking-[-0.025em] leading-[1.22] text-[#0B1020] group-hover:text-[#3985F6] transition-colors">
+          <HeadingTag className="mt-3 font-display text-xl sm:text-[1.4rem] font-semibold tracking-[-0.025em] leading-[1.22] text-[#0B1020] group-hover:text-[#3985F6] transition-colors">
             {project.title}
-          </h3>
+          </HeadingTag>
 
           <p className="mt-3 text-sm sm:text-[15px] leading-[1.7] text-[#475569]">
             {project.shortDescription}

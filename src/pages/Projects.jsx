@@ -1,14 +1,11 @@
-import { useEffect } from 'react';
+import PageSEO from '../components/PageSEO';
 import ProjectsHero from '../components/projects/ProjectsHero';
 import ProjectGrid from '../components/projects/ProjectGrid';
 
 export default function Projects() {
-  useEffect(() => {
-    document.title = 'Selected Projects — Lova Mahesh Siriki';
-  }, []);
-
   return (
     <div>
+      <PageSEO path="/projects" />
       <ProjectsHero />
       <ProjectGrid />
     </div>
