@@ -28,9 +28,9 @@ export const profileData = {
   },
   contact: {
     email: 'lovamaheshsiriki@gmail.com',
-    phone: '+91 9391237293',
-    phoneHref: 'tel:+919391237293',
-    whatsappUrl: 'https://wa.me/919391237293',
+    phone: '+91 9391237283',
+    phoneHref: 'tel:+919391237283',
+    whatsappUrl: 'https://wa.me/919391237283',
     github: 'https://github.com/lovamaheshsiriki',
     linkedin: 'https://www.linkedin.com/in/lovamahesh/',
   },
